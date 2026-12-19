@@ -5,7 +5,7 @@
  * percentage >= 40   Pass Class
  * percentage < 40    Not Pass
  */
-package day2;
+package Day2;
 
 import java.util.Scanner;
 

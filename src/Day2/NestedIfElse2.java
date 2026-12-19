@@ -5,7 +5,7 @@
  * monthlySalary >= 25000    OK
  * monthlySalary < 25000     Not OK
  */
-package day1;
+package Day2;
 
 import java.util.Scanner;
 
